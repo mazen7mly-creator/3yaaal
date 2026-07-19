@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>إظهار النص</title>
+
+<style>
+button{
+    padding: 10px 20px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+#text{
+    display: none;
+    margin-top: 20px;
+    font-size: 36px; /* حجم الخط بعد الضغط */
+    font-weight: bold;
+    color: blue;
+}
+</style>
+</head>
+
+<body>
+
+<button onclick="showText()">اضغط هنا</button>
+
+<div id="text">
+    انا هموت و اعرف انت ليه بتاع عيال صغيره ...كرفان الناس الكبيره اثر عليك
+    <br>
+     يا سفاح الاندر ادج
+     
+     <br>
+     دا انت بضييين ي راجل
+    
+</div>
+
+<script>
+function showText() {
+    var text = document.getElementById("text");
+    text.style.display = (text.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
